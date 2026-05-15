@@ -30,6 +30,10 @@ surveillance-knowledge/
 - [MP4](./docs/03-封装格式/MP4.md) - MP4封装格式
 - [FLV](./docs/03-封装格式/FLV.md) - FLV封装格式
 
+### 04-实际应用
+- [rtsp-player-mini](./demos/rtsp-player-mini/) - 最小化FFmpeg RTSP播放器，基于Qt实现
+  - [案例分析](./demos/rtsp-player-mini/案例分析.md) - 核心代码解析和实战要点
+
 ## 🚀 快速开始
 
 ### 克隆仓库
